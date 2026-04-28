@@ -1,0 +1,8 @@
+*.h5
+*.keras
+*.pkl
+*.joblib
+.autoclaude/
+__pycache__/
+*.pyc
+.env
